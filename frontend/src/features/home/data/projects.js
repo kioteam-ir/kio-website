@@ -1,5 +1,14 @@
 export const PROJECTS = [
   {
+    id: "buildingasia",
+    tag: "فروشگاهی",
+    title: "لوازم ساختمانی آسیا",
+    description:
+      "پلتفرم فروشگاهی لوازم ساختمانی و شیرآلات با دسته‌بندی محصولات، معرفی برندها، سبد خرید و مدیریت سفارشات.",
+    image: "/projects/buildingasia.jpg",
+    url: "https://buildingasia.ir",
+  },
+  {
     id: "loan",
     tag: "مدیریت",
     title: "مدیریت وام و صندوق",
@@ -10,11 +19,11 @@ export const PROJECTS = [
   {
     id: "shop",
     tag: "فروشگاهی",
-    title: "فروشگاه موبایل احمدزاده",
+    title: "فروشگاه موبایل اپل کاج",
     description:
       "پلتفرم فروشگاهی کامل با پنل مدیریت، سیستم پرداخت، و ردیابی سفارشات در لحظه.",
-    image: "/projects/electro.png",
-    url: "https://mobileahmadzadeh.com",
+    image: "/projects/applekaaj.jpg",
+    url: "https://applekaaj.com",
   },
   {
     id: "presenting",
